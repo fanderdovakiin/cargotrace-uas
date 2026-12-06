@@ -87,34 +87,11 @@
                     <button type="submit" class="btn-primary w-full py-2.5">Masuk</button>
                 </form>
 
-                <div class="mt-7 rounded-md border border-line bg-canvas p-3.5">
-                    <p class="mb-2 text-[11px] font-semibold tracking-wide text-slate-500">AKUN DEMO</p>
-                    <div class="space-y-1.5 text-[12px]">
-                        @foreach ([['Admin', 'admin@cargotrace.test'], ['Operator', 'operator@cargotrace.test'], ['Customer', 'customer@cargotrace.test']] as [$role, $mail])
-                            <button type="button" data-fill="{{ $mail }}"
-                                    class="flex w-full items-center justify-between rounded border border-transparent px-2 py-1 text-left hover:border-line hover:bg-white">
-                                <span class="font-medium text-ink-700">{{ $role }}</span>
-                                <span class="font-mono text-[11px] text-slate-500">{{ $mail }}</span>
-                            </button>
-                        @endforeach
-                    </div>
-                    <p class="mt-2 text-[11px] text-slate-400">Kata sandi semua akun: <span class="font-mono font-semibold text-slate-600">password</span></p>
-                </div>
-
-                <p class="mt-6 text-center text-[12px] text-slate-400">
+                <p class="mt-8 text-center text-[12px] text-slate-400">
                     Punya nomor resi? <a href="{{ route('home') }}" class="font-semibold text-brand-600 hover:underline">Lacak tanpa login</a>
                 </p>
             </div>
         </section>
     </div>
-
-    <script>
-        document.querySelectorAll('[data-fill]').forEach((btn) => {
-            btn.addEventListener('click', () => {
-                document.getElementById('email').value = btn.dataset.fill;
-                document.getElementById('password').value = 'password';
-            });
-        });
-    </script>
 </body>
 </html>
