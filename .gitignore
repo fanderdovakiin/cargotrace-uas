@@ -1,0 +1,68 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+/auth.json
+
+# PHP dependencies / generated helper files
+/vendor/
+_ide_helper.php
+.phpactor.json
+
+# Node dependencies and generated frontend assets
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+
+# Local databases and sidecar files
+/database/*.sqlite*
+/database/*.db*
+
+# Laravel generated cache and runtime data
+/bootstrap/cache/*.php
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/storage/pail
+/storage/*.key
+
+# Local test / debug output
+/.phpunit.result.cache
+/.phpunit.cache/
+/external-api-error.txt
+*.log
+
+# IDE / OS / local tools
+/.codex/
+/.cursor/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+.DS_Store
+Thumbs.db
+Homestead.json
+Homestead.yaml
+
+# PHPUnit cache
+/.phpunit.result.cache
+/.phpunit.cache/
+
+# Laravel runtime and generated files
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+
+# Local debugging artifacts
+/LAPORAN_FINAL_REGRESSION_FIX.md
+/LAPORAN_PERBAIKAN_TAHAP_*.md
+/external-api-error.txt
+
+# Local logs
+npm-debug.log*
